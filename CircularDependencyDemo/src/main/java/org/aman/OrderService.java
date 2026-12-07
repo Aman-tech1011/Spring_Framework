@@ -13,4 +13,7 @@ public class OrderService {
         paymentService.pay();
         System.out.println("Order Placed");
     }
+    public void details(){
+        System.out.println("Products details");
+    }
 }
